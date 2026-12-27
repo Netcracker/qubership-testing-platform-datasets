@@ -72,7 +72,7 @@ jobs:
           path: 'qubership-testing-platform-helm-hook-helper'
 
       - name: Postgres up
-        uses: netcracker/qubership-testing-platform-helm-hook-helper/.github/actions/databases/postgres_for_build@4b27c18444ffaed0fb54978ecf84ebd559aa03cc # main
+        uses: netcracker/qubership-testing-platform-helm-hook-helper/.github/actions/databases/postgres_for_build@77f00014496dc3649169a202bef972f7cfcdde14 # main
         with:
           postgresql_user: datasets
           postgresql_password: datasets
@@ -80,7 +80,7 @@ jobs:
           postgresql_admin_password: postgres
 
       - name: Mongo up
-        uses: netcracker/qubership-testing-platform-helm-hook-helper/.github/actions/databases/mongo_for_build@4b27c18444ffaed0fb54978ecf84ebd559aa03cc # main
+        uses: netcracker/qubership-testing-platform-helm-hook-helper/.github/actions/databases/mongo_for_build@77f00014496dc3649169a202bef972f7cfcdde14 # main
         with:
           mongo_user: dsuser
           mongo_password: dspass
@@ -117,7 +117,7 @@ jobs:
           path: 'qubership-testing-platform-helm-hook-helper'
 
       - name: Postgres up
-        uses: netcracker/qubership-testing-platform-helm-hook-helper/.github/actions/databases/postgres_for_build@4b27c18444ffaed0fb54978ecf84ebd559aa03cc # main
+        uses: netcracker/qubership-testing-platform-helm-hook-helper/.github/actions/databases/postgres_for_build@77f00014496dc3649169a202bef972f7cfcdde14 # main
         with:
           postgresql_user: datasets
           postgresql_password: datasets
@@ -125,7 +125,7 @@ jobs:
           postgresql_admin_password: postgres
 
       - name: Mongo up
-        uses: netcracker/qubership-testing-platform-helm-hook-helper/.github/actions/databases/mongo_for_build@4b27c18444ffaed0fb54978ecf84ebd559aa03cc # main
+        uses: netcracker/qubership-testing-platform-helm-hook-helper/.github/actions/databases/mongo_for_build@77f00014496dc3649169a202bef972f7cfcdde14 # main
         with:
           mongo_user: dsuser
           mongo_password: dspass
@@ -235,7 +235,7 @@ jobs:
   run-tests:
     needs: [ docker-build ]
     if: ${{ needs.docker-build.result == 'success' }}
-    uses: netcracker/qubership-testing-platform-helm-hook-helper/.github/workflows/deploy-run-tests.yaml@4b27c18444ffaed0fb54978ecf84ebd559aa03cc # main
+    uses: netcracker/qubership-testing-platform-helm-hook-helper/.github/workflows/deploy-run-tests.yaml@77f00014496dc3649169a202bef972f7cfcdde14 # main
     with:
       repository_name: ${{ github.event.repository.name }}
       service_name: 'atp-datasets'
